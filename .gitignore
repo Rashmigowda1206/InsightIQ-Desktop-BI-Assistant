@@ -1,0 +1,42 @@
+# Dependencies & virtual environments
+node_modules/
+backend/.venv/
+.venv/
+venv/
+
+# Build & bundler outputs
+dist/
+dist-ssr/
+src-tauri/target/
+src-tauri/gen/schemas/
+src-tauri/resources/backend/
+backend/build/
+backend/dist/
+*.exe
+*.msi
+*.dll
+*.pyd
+
+# Local databases, logs & runtime caches
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
+logs/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Secrets & environment config
+.env
+.env.*
+*.pem
+*.key
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

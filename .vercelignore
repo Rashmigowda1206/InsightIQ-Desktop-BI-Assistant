@@ -1,0 +1,14 @@
+src-tauri/
+screenshots/
+scripts/
+backend/.venv/
+backend/tests/
+backend/build/
+backend/dist/
+backend/insightiq_backend.spec
+*.exe
+*.duckdb
+*.duckdb.wal
+*.db
+node_modules/
+dist/

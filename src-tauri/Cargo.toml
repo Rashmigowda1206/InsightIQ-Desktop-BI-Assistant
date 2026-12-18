@@ -1,0 +1,22 @@
+[package]
+name = "insightiq"
+version = "1.0.0"
+description = "InsightIQ — AI-Powered Business Intelligence Desktop Application"
+authors = ["InsightIQ"]
+edition = "2021"
+
+[lib]
+name = "insightiq_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tauri-plugin-fs = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-shell = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
